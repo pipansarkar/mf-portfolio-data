@@ -1,5 +1,5 @@
 {
-  "month": "2026-10",
+  "month": "2026-11",
   "crawl": [
     {
       "amc": "absl",
@@ -15,16 +15,18 @@
     },
     {
       "amc": "axis",
-      "status": "no_files",
-      "detail": "no matching download on the page",
-      "files": []
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/axis/Monthly_Portfolio_30_11_2026_c71955371c.xlsx"
+      ]
     },
     {
       "amc": "baroda",
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/baroda/Portfolio_Holdings_and_Exposure-October_2026_20839.xlsx"
+        "raw/2026-11/baroda/Portfolio_Holdings_and_Exposure-November_2026_21256.xlsx"
       ]
     },
     {
@@ -32,10 +34,11 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/capitalmind/CMARB_Monthly_Portfolio_Disclosure_October_2026_020a9486ac.xlsx",
-        "raw/2026-10/capitalmind/CMFLEXI_Monthly_Portfolio_Disclosure_October_2026_d02f06206d.xlsx",
-        "raw/2026-10/capitalmind/CMLIQ_Monthly_Portfolio_Disclosure_October_2026_b9cc0c9be0.xlsx",
-        "raw/2026-10/capitalmind/CMMAAF_Monthly_Portfolio_Disclosure_October_2026_745d34b69e.xlsx"
+        "raw/2026-11/capitalmind/CMARB_Monthly_Portfolio_Disclosure_November_2026_da8b157f95.xlsx",
+        "raw/2026-11/capitalmind/CMFLEXI_Monthly_Portfolio_Disclosure_November_2026_3750730c77.xlsx",
+        "raw/2026-11/capitalmind/CMLIQ_Monthly_Portfolio_Disclosure_November_2026_719a8adffe.xlsx",
+        "raw/2026-11/capitalmind/CMMAAF_Monthly_Portfolio_Disclosure_June_2026_11dcac4356.xlsx",
+        "raw/2026-11/capitalmind/CMMAAF_Monthly_Portfolio_Disclosure_November_2026_7e6f795d10.xlsx"
       ]
     },
     {
@@ -43,8 +46,8 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/dsp/DSP_ISIN_DEBT_Portfolio_as_on_31_Oct_2026.xlsx",
-        "raw/2026-10/dsp/DSP_Equity_FOF_ISIN_Portfolio_as_on_31_Oct_2026.xlsx"
+        "raw/2026-11/dsp/DSP_Equity_ISIN_Portfolio_as_on_30_Nov_2026.xlsx",
+        "raw/2026-11/dsp/DSP_Debt_ISIN_Portfolio_as_on_30_Nov_2026.xlsx"
       ]
     },
     {
@@ -52,311 +55,46 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/groww/Monthly_Portfolio-_Oct_31_2026.xlsx"
+        "raw/2026-11/groww/Monthly_Portfolio-_Nov_30_2026.xlsx"
       ]
     },
     {
       "amc": "hdfc",
-      "status": "ok",
-      "detail": "",
-      "files": [
-        "raw/2026-10/hdfc/Monthly HDFC Aggressive Hybrid Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Arbitrage Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC BSE 500 ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC BSE 500 INDEX FUND - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC BSE India Sector Leaders Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC BSE REITS and Commercial Real Estate Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC BSE SENSEX ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC BSE Sensex Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Balanced Advantage Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Banking  Financial Services Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Banking and PSU Debt Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Business Cycle Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Charity Fund for Cancer Cure - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Childrens Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Conservative Hybrid Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Consumption Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Corporate Bond Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Credit Risk Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Defence Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Developed World Overseas Equity Passive FOF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Diversified Equity All Cap Active FOF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Dividend Yield Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Dynamic Term Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC ELSS - Tax Saver Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Equity Savings Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC FMP 1861D March 2022 - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC FMP 1876D March 2022 - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC FMP 2638D February 2023 - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC FTSE India Equity ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Flexi Cap Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Floating Interest Rates Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Focused Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Gilt Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Gold ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Gold ETF Fund of Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Gold Silver Passive FOF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Housing Opportunities Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Income Plus Arbitrage Active FOF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Income Plus Arbitrage Omni FOF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Infrastructure Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Innovation Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Large  Mid Cap Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Large Cap Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Liquid Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Long Term Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC MNC Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Manufacturing Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Medium Term Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Medium to Long Term Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Mid Cap Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Money Market Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Multi Asset Allocation Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Multi Cap Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Multi-Asset Active FOF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY 100 ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY 100 Equal Weight Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY 100 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY 1D RATE LIQUID ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY 50 ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY BANK ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY G-Sec Apr 2029 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY IT ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY MIDCAP 150 ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY MIDCAP 150 INDEX FUND - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY NEXT 50 ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY Next 50 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY PSU BANK ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY Private Bank ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY REALTY INDEX FUND - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY SDL Plus G-Sec Jun 2027 40.60 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY SMALLCAP 250 ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY SMALLCAP 250 INDEX FUND - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY Top 20 Equal Weight Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY100 LOW VOLATILITY 30 ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY100 Low Volatility 30 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY200 MOMENTUM 30 ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY200 MOMENTUM 30 INDEX FUND - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC NIFTY50 Equal weight Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty 50 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty Auto Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty G-Sec Dec 2026 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty G-Sec July 2031 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty G-Sec Jun 2027 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty G-Sec Jun 2036 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty G-Sec Sep 2032 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty Growth Sectors 15 ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty India Consumption Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty India Digital Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty LargeMidcap 250 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty LargeMidcap250 Plus 8-13 yr G-Sec 70.30 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty Metal ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty Metal ETF FOF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty100 Quality 30 ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty100 Quality 30 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty50 Value 20 ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Nifty500 Multicap 50.25.25 Index Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Overnight Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Pharma and Healthcare Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Retirement Fund - Equity Plan - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Retirement Fund - Hybrid-Debt Plan - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Retirement Fund - Hybrid-Equity Plan - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC SILVER ETF - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Short Term Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Silver ETF Fund of Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Small Cap Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Technology Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Transportation and Logistics Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Ultra Short Term Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Ultra Short to Short Term Fund - 31 October 2026.xlsx",
-        "raw/2026-10/hdfc/Monthly HDFC Value Fund - 31 October 2026.xlsx"
-      ]
+      "status": "no_files",
+      "detail": "waiting for links from the Mac browser collector",
+      "files": []
     },
     {
       "amc": "helios",
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/helios/helios-arbitrage-fund-monthly-portfolio-as-on-31-october-2026.xlsx",
-        "raw/2026-10/helios/helios-balanced-advantage-fund-monthly-portfolio-as-on-31st-october-2026.xlsx",
-        "raw/2026-10/helios/helios-financial-services-fund-monthly-portfolio-as-on-31st-october-2026.xlsx",
-        "raw/2026-10/helios/helios-flexi-cap-fund-monthly-portfolio-as-on-31st-october-2026.xlsx",
-        "raw/2026-10/helios/helios-large-mid-cap-fund-monthly-portfolio-as-on-31st-october-2026.xlsx",
-        "raw/2026-10/helios/helios-mid-cap-fund-monthly-portfolio-as-on-31st-october-2026.xlsx",
-        "raw/2026-10/helios/helios-overnight-fund-monthly-portfolio-as-on-31st-october-2026.xlsx",
-        "raw/2026-10/helios/helios-small-cap-fund-monthly-portfolio-as-on-31st-october-2026.xlsx"
+        "raw/2026-11/helios/helios-arbitrage-fund-monthly-portfolio-as-on-30-november-2026.xlsx",
+        "raw/2026-11/helios/helios-balanced-advantage-fund-monthly-portfolio-as-on-30-november-2026.xlsx",
+        "raw/2026-11/helios/helios-financial-services-fund-monthly-portfolio-as-on-30th-november-2026.xlsx",
+        "raw/2026-11/helios/helios-flexi-cap-fund-monthly-portfolio-as-on-30th-november-2026.xlsx",
+        "raw/2026-11/helios/helios-large-mid-cap-fund-monthly-portfolio-as-on-30th-november-2026.xlsx",
+        "raw/2026-11/helios/helios-mid-cap-fund-monthly-portfolio-as-on-30th-november-2026.xlsx",
+        "raw/2026-11/helios/helios-overnight-fund-monthly-portfolio-as-on-30th-november-2026.xlsx",
+        "raw/2026-11/helios/helios-small-cap-fund-monthly-portfolio-as-on-30th-november-2026.xlsx"
       ]
     },
     {
       "amc": "icici",
-      "status": "ok",
-      "detail": "",
-      "files": [
-        "raw/2026-10/icici/ICICI_Prudential_Arbitrage_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Balanced_Advantage_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Balanced_Hybrid_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Banking_Financial_Services_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Banking_and_PSU_Debt_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_BHARAT_22_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Bharat_Consumption_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_BSE_500_ETF_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_BSE_500_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_BSE_Insurance_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_BSE_Liquid_Rate_ETF_-_Growth.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_BSE_Liquid_Rate_ETF_-_IDCW.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_BSE_Midcap_Select_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_BSE_Sensex_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_BSE_Sensex_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Business_Cycle_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Children_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Commodities_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Conglomerate_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Conservative_Hybrid_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Contra_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Corporate_Bond_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Credit_Risk_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_CRISIL-IBX_Financial_Services_3-6_Months_Debt_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Diversified_Debt_Strategy_Active_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Diversified_Equity_All_Cap_Active_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Diversified_Equity_All_Cap_Omni_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Dividend_Yield_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Dynamic_Asset_Allocation_Active_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Dynamic_Asset_Allocation_Passive_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Dynamic_Term_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_ELSS_Tax_Saver_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Energy_Opportunities_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Equity_Minimum_Variance_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Equity_Savings_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_ESG_Exclusionary_Strategy_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Exports_and_Services_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Fixed_Maturity_Plan_-_Series_85_-_10_Years_Plan_I.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Flexi_Cap_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Floating_Interest_Rates_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_FMCG_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Focused_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Gilt_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Global_Advantage_Fund_FOF_.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Global_Stable_Equity_Fund_FOF_.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Gold_ETF_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Gold_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Healthcare_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_PRUDENTIAL_HOUSING_OPPORTUNITIES_FUND.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Income_plus_Arbitrage_Omni_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_India_Opportunities_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Infrastructure_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Innovation_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Large_Mid_Cap_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Large_Cap_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Life_Cycle_Fund_2031.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Life_Cycle_Fund_2036.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Life_Cycle_Fund_2041.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Liquid_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Long_Term_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Long_Term_Wealth_Enhancement_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Manufacturing_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Medium_Term_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Medium_to_Long_Term_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Mid_Cap_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_MNC_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Money_Market_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Multi_Asset_Allocation_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Multi_Cap_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Multi_Sector_Passive_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Multi-Asset_Active_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_NASDAQ_100_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_5_yr_Benchmark_G-SEC_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_10_yr_Benchmark_G-Sec_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_50_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_50_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_100_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_100_Low_Volatility_30_ETF_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_100_Low_Volatility_30_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_200_Momentum_30_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_200_Momentum_30_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_200_Quality_30_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_500_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Alpha_Low_-_Volatility_30_ETF_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Alpha_Low-_Volatility_30_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Auto_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Auto_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Bank_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Bank_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Commodities_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_EV_New_Age_Automotive_ETF_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_EV_New_Age_Automotive_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Financial_Services_Ex-Bank_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_FMCG_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_G-sec_Dec_2030_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Healthcare_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_India_Consumption_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Infrastructure_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_IT_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_IT_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_LargeMidcap_250_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Metal_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Midcap_150_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Midcap_150_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Next_50_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Next_50_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Oil_Gas_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Pharma_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Pharma_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Private_Bank_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Private_Bank_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_PSU_Bank_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_PSU_Bond_Plus_SDL_Sep_2027_4060_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_SDL_Dec_2028_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_SDL_Sep_2027_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Smallcap_250_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Smallcap_250_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Top_15_Equal_Weight_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty_Top_15_Equal_Weight_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty50_Equal_Weight_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty50_Value_20_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty50_Value_20_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty200_Quality_30_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty200_Value_30_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Nifty200_Value_30_Index_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Overnight_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Passive_Multi-Asset_Fund_of_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_PRUDENTIAL_PSU_EQUITY_FUND.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Quality_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Quant_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Retirement_Fund_-_Hybrid_Aggressive_Plan.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Retirement_Fund_-_Hybrid_Conservative_Plan.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Retirement_Fund_-_Pure_Debt_Plan.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Retirement_Fund_-_Pure_Equity_Plan.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Rural_Opportunities_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Short_Term_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Silver_ETF_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_PRUDENTIAL_SILVER_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Small_Cap_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Strategic_Metal_and_Energy_Equity_Fund_of_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Technology_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Transportation_and_Logistics_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Ultra_Short_Term_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Ultra_Short_to_Short_Term_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_US_Bluechip_Equity_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Value_Fund.xlsx",
-        "raw/2026-10/icici/BHARAT_22_ETF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_10_year_Constant_Maturity_Gilt_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Active_Momentum_Fund.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Aggressive_Hybrid_Active_FOF.xlsx",
-        "raw/2026-10/icici/ICICI_Prudential_Aggressive_Hybrid_Fund.xlsx"
-      ]
+      "status": "error",
+      "detail": "RemoteDisconnected: Remote end closed connection without response",
+      "files": []
     },
     {
       "amc": "jm",
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/jm/Monthly_Portfolio_-_JM_Large_Cap_Fund_-_Oct_31_2026.xlsx",
-        "raw/2026-10/jm/Monthly_Portfolio_-_JM_Mid_cap_Fund_-_Oct_31_2026.xlsx",
-        "raw/2026-10/jm/Monthly_Portfolio_-_JM_Multi_Asset_Allocation_Fund-_Oct_31_2026.xlsx",
-        "raw/2026-10/jm/Monthly_Portfolio_-_JM_Small_Cap_Fund_-_Oct_31_2026.xlsx",
-        "raw/2026-10/jm/Monthly_Portfolio-_JM_Aggressive_Hybrid_Fund_-_Oct_31_2026.xlsx"
+        "raw/2026-11/jm/Monthly_Portfolio_-_JM_Large_Cap_Fund_-_Nov_30_2026.xlsx",
+        "raw/2026-11/jm/Monthly_Portfolio_-_JM_Mid_cap_Fund_-_Nov_30_2026.xlsx",
+        "raw/2026-11/jm/Monthly_Portfolio_-_JM_Multi_Asset_Allocation_Fund-_Nov_30_2026.xlsx",
+        "raw/2026-11/jm/Monthly_Portfolio_-_JM_Small_Cap_Fund_-_Nov_30_2026.xlsx",
+        "raw/2026-11/jm/Monthly_Portfolio-_JM_Aggressive_Hybrid_Fund_-_Nov_30_2026.xlsx"
       ]
     },
     {
@@ -364,54 +102,56 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/mirae/200ewfof_oct2026.xlsx",
-        "raw/2026-10/mirae/alpha_oct2026.xlsx",
-        "raw/2026-10/mirae/alphafof_oct2026.xlsx",
-        "raw/2026-10/mirae/b2cetf_oct2026.xlsx",
-        "raw/2026-10/mirae/bseitif_oct2026.xlsx",
-        "raw/2026-10/mirae/defenfof_oct2026.xlsx",
-        "raw/2026-10/mirae/energy_oct2026.xlsx",
-        "raw/2026-10/mirae/evetf_oct2026.xlsx",
-        "raw/2026-10/mirae/health_oct2026.xlsx",
-        "raw/2026-10/mirae/hybetf_oct2026.xlsx",
-        "raw/2026-10/mirae/hybif_oct2026.xlsx",
-        "raw/2026-10/mirae/infra_oct2026.xlsx",
-        "raw/2026-10/mirae/internet_oct2026.xlsx",
-        "raw/2026-10/mirae/itetf_oct2026.xlsx",
-        "raw/2026-10/mirae/mabaf_oct2026.xlsx",
-        "raw/2026-10/mirae/mabff_oct2026.xlsx",
-        "raw/2026-10/mirae/mabpf_oct2026.xlsx",
-        "raw/2026-10/mirae/macmf_oct2026.xlsx",
-        "raw/2026-10/mirae/maebf_oct2026.xlsx",
-        "raw/2026-10/mirae/maetf_oct2026.xlsx",
-        "raw/2026-10/mirae/mafcf_oct2026.xlsx",
-        "raw/2026-10/mirae/maff_oct2026.xlsx",
-        "raw/2026-10/mirae/mafgf_oct2026.xlsx",
-        "raw/2026-10/mirae/mafpf_oct2026.xlsx",
-        "raw/2026-10/mirae/magef_oct2026.xlsx",
-        "raw/2026-10/mirae/mahcf_oct2026.xlsx",
-        "raw/2026-10/mirae/mahsf_oct2026.xlsx",
-        "raw/2026-10/mirae/mahtf_oct2026.xlsx",
-        "raw/2026-10/mirae/maipf_oct2026.xlsx",
-        "raw/2026-10/mirae/maldf_oct2026.xlsx",
-        "raw/2026-10/mirae/mamaaf_oct2026.xlsx",
-        "raw/2026-10/mirae/mang813f_oct2026.xlsx",
-        "raw/2026-10/mirae/manmf_oct2026.xlsx",
-        "raw/2026-10/mirae/maonf_oct2026.xlsx",
-        "raw/2026-10/mirae/mascf_oct2026.xlsx",
-        "raw/2026-10/mirae/maslf_oct2026.xlsx",
-        "raw/2026-10/mirae/matsf_oct2026.xlsx",
-        "raw/2026-10/mirae/mdbf_oct2026.xlsx",
-        "raw/2026-10/mirae/metaletf_oct2026.xlsx",
-        "raw/2026-10/mirae/midsmall_oct2026.xlsx",
-        "raw/2026-10/mirae/miiof_oct2026.xlsx",
-        "raw/2026-10/mirae/milpf_oct2026.xlsx",
-        "raw/2026-10/mirae/mtetf_oct2026.xlsx",
-        "raw/2026-10/mirae/psubetf_oct2026.xlsx",
-        "raw/2026-10/mirae/sensex_oct2026.xlsx",
-        "raw/2026-10/mirae/smartfof_oct2026.xlsx",
-        "raw/2026-10/mirae/smqetf_oct2026.xlsx",
-        "raw/2026-10/mirae/tm750_oct2026.xlsx"
+        "raw/2026-11/mirae/1dgrowth_nov2026.xlsx",
+        "raw/2026-11/mirae/200ewetf_nov2026.xlsx",
+        "raw/2026-11/mirae/50ew_nov2026.xlsx",
+        "raw/2026-11/mirae/912ibxfs_nov2026.xlsx",
+        "raw/2026-11/mirae/alpha_nov2026.xlsx",
+        "raw/2026-11/mirae/alphafof_nov2026.xlsx",
+        "raw/2026-11/mirae/b2cetf_nov2026.xlsx",
+        "raw/2026-11/mirae/evetf_nov2026.xlsx",
+        "raw/2026-11/mirae/fmps6p1_nov2026.xlsx",
+        "raw/2026-11/mirae/hybif_nov2026.xlsx",
+        "raw/2026-11/mirae/infraetf_nov2026.xlsx",
+        "raw/2026-11/mirae/itetf_nov2026.xlsx",
+        "raw/2026-11/mirae/mabaf_nov2026.xlsx",
+        "raw/2026-11/mirae/mabff_nov2026.xlsx",
+        "raw/2026-11/mirae/macbf_nov2026.xlsx",
+        "raw/2026-11/mirae/macif_nov2026.xlsx",
+        "raw/2026-11/mirae/macmf_nov2026.xlsx",
+        "raw/2026-11/mirae/maeaf_nov2026.xlsx",
+        "raw/2026-11/mirae/maff_nov2026.xlsx",
+        "raw/2026-11/mirae/maftf_nov2026.xlsx",
+        "raw/2026-11/mirae/magef_nov2026.xlsx",
+        "raw/2026-11/mirae/mahcf_nov2026.xlsx",
+        "raw/2026-11/mirae/mahsf_nov2026.xlsx",
+        "raw/2026-11/mirae/maipf_nov2026.xlsx",
+        "raw/2026-11/mirae/maldf_nov2026.xlsx",
+        "raw/2026-11/mirae/mammf_nov2026.xlsx",
+        "raw/2026-11/mirae/man50etf_nov2026.xlsx",
+        "raw/2026-11/mirae/manjf_nov2026.xlsx",
+        "raw/2026-11/mirae/manmf_nov2026.xlsx",
+        "raw/2026-11/mirae/mansj28f_nov2026.xlsx",
+        "raw/2026-11/mirae/maonf_nov2026.xlsx",
+        "raw/2026-11/mirae/masef_nov2026.xlsx",
+        "raw/2026-11/mirae/maslf_nov2026.xlsx",
+        "raw/2026-11/mirae/matsf_nov2026.xlsx",
+        "raw/2026-11/mirae/mausf_nov2026.xlsx",
+        "raw/2026-11/mirae/mdbf_nov2026.xlsx",
+        "raw/2026-11/mirae/metaletf_nov2026.xlsx",
+        "raw/2026-11/mirae/metalfof_nov2026.xlsx",
+        "raw/2026-11/mirae/miccf_nov2026.xlsx",
+        "raw/2026-11/mirae/midsmall_nov2026.xlsx",
+        "raw/2026-11/mirae/mnsfof_nov2026.xlsx",
+        "raw/2026-11/mirae/multietf_nov2026.xlsx",
+        "raw/2026-11/mirae/n50if_nov2026.xlsx",
+        "raw/2026-11/mirae/sensex_nov2026.xlsx",
+        "raw/2026-11/mirae/silvrfof_nov2026.xlsx",
+        "raw/2026-11/mirae/smartfof_nov2026.xlsx",
+        "raw/2026-11/mirae/sml250_nov2026.xlsx",
+        "raw/2026-11/mirae/smqfof_nov2026.xlsx",
+        "raw/2026-11/mirae/tm750_nov2026.xlsx",
+        "raw/2026-11/mirae/top20etf_nov2026.xlsx"
       ]
     },
     {
@@ -419,7 +159,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/motilal/Scheme_Portfolio_Details_October_2026.xlsx"
+        "raw/2026-11/motilal/Scheme_Portfolio_Details_November_2026.xlsx"
       ]
     },
     {
@@ -427,7 +167,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/nippon/NIMF-MONTHLY-PORTFOLIO-31-Oct-26.xls"
+        "raw/2026-11/nippon/NIMF-MONTHLY-PORTFOLIO-30-Nov-26.xls"
       ]
     },
     {
@@ -435,14 +175,14 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/nj/NJ-MF-Monthly-Portfolio-NBAF-October-2026-20261109050704.XLS",
-        "raw/2026-10/nj/NJ-MF-Monthly-Portfolio-NJABF-October-2026-20261109050624.XLS",
-        "raw/2026-10/nj/NJ-MF-Monthly-Portfolio-NJELSTCH-October-2026-20261109050735.XLS",
-        "raw/2026-10/nj/NJ-MF-Monthly-Portfolio-NJFCP-October-2026-20261109050759.XLS",
-        "raw/2026-10/nj/NJ-MF-Monthly-Portfolio-NJMOF-October-2026-20261109050823.XLS",
-        "raw/2026-10/nj/NJ-MF-Monthly-Portfolio-NJOVERFD-October-2026-20261109050849.XLS",
-        "raw/2026-10/nj/NJ-MF-Monthly-Portfolio-NJOVERFD-September-2026-20261008113408.xlsx",
-        "raw/2026-10/nj/NJ-MF-Monthly-Portfolio-NVAF-October-2026-20261109050559.XLS"
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NBAF-November-2026-20261209063218.xlsx",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJABF-November-2026-20261209063126.xlsx",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJELSTCH-November-2026-20261209063304.xlsx",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJFCP-November-2026-20261209063413.xlsx",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJMOF-November-2026-20261209063514.xlsx",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJOVERFD-November-2026-20261209063545.xlsx",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJOVERFD-October-2026-20261109050849.XLS",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NVAF-November-2026-20261209063628.xlsx"
       ]
     },
     {
@@ -450,9 +190,9 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/oldbridge/OBMF_Arbitrage_Portfolio_Oct_26_d1c0c846d3.xlsx",
-        "raw/2026-10/oldbridge/OBMF_Flexi_Cap_Portfolio_Oct_26_394d44fbd0.xlsx",
-        "raw/2026-10/oldbridge/OBMF_Focused_Portfolio_Oct_26_5fbc27763f.xlsx"
+        "raw/2026-11/oldbridge/OBMF_Arbitrage_Portfolio_Nov_26_f125be240e.xlsx",
+        "raw/2026-11/oldbridge/OBMF_Flexi_Cap_Portfolio_Nov_26_f09321650b.xlsx",
+        "raw/2026-11/oldbridge/OBMF_Focused_Portfolio_Nov_26_b353bc96cf.xlsx"
       ]
     },
     {
@@ -460,14 +200,14 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/ppfas/PPAF_PPFAS_Monthly_Portfolio_Report_October_31_2026.xlsx",
-        "raw/2026-10/ppfas/PPCHF_PPFAS_Monthly_Portfolio_Report_October_31_2026.xlsx",
-        "raw/2026-10/ppfas/PPDAAF_PPFAS_Monthly_Portfolio_Report_October_31_2026.xlsx",
-        "raw/2026-10/ppfas/PPFAS_Monthly_Portfolio_Report_October_31_2026.xls",
-        "raw/2026-10/ppfas/PPFCF_PPFAS_Monthly_Portfolio_Report_October_31_2026.xlsx",
-        "raw/2026-10/ppfas/PPLCF_PPFAS_Monthly_Portfolio_Report_October_31_2026.xlsx",
-        "raw/2026-10/ppfas/PPLF_PPFAS_Monthly_Portfolio_Report_October_31_2026.xlsx",
-        "raw/2026-10/ppfas/PPTSF_PPFAS_Monthly_Portfolio_Report_October_31_2026.xlsx"
+        "raw/2026-11/ppfas/PPAF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx",
+        "raw/2026-11/ppfas/PPCHF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx",
+        "raw/2026-11/ppfas/PPDAAF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx",
+        "raw/2026-11/ppfas/PPFAS_Monthly_Portfolio_Report_November_30_2026.xls",
+        "raw/2026-11/ppfas/PPFCF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx",
+        "raw/2026-11/ppfas/PPLCF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx",
+        "raw/2026-11/ppfas/PPLF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx",
+        "raw/2026-11/ppfas/PPTSF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx"
       ]
     },
     {
@@ -481,7 +221,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/sbi/all-schemes-monthly-portfolio---as-on-31st-october-2026.xlsx"
+        "raw/2026-11/sbi/all-schemes-monthly-portfolio---as-on-30th-november-2026178a56e5-b4b8-4f5f-9e4d-94d0d77aaa7c.xlsx"
       ]
     },
     {
@@ -489,7 +229,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/shriram/Monthly-Portfolio-Shriram-Mutual-Fund-October-2026.xls"
+        "raw/2026-11/shriram/Monthly-Portfolio-Shriram-Mutual-Fund-November-2026.xls"
       ]
     },
     {
@@ -497,7 +237,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx"
+        "raw/2026-11/tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx"
       ]
     },
     {
@@ -505,10 +245,10 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10/uti/Fut_Disclo-Fut_Exposure_Sebi_Format-01-Oct-2026-31-Oct-2026_FINAL.xls",
-        "raw/2026-10/uti/Divmast_asof-01-Oct-2026-31-Oct-2026_final.xls",
-        "raw/2026-10/uti/Sebi_Exposure_as_on_31_Oct_2026_FINAL.xlsx",
-        "raw/2026-10/uti/Risk-o-meter_Funds_and_Benchmark_Oct2026.xlsx"
+        "raw/2026-11/uti/Divmast_asof-01-Oct-2026-30-Nov-2026_FINAL.xls",
+        "raw/2026-11/uti/Fut_Disclo-Fut_Exposure_Sebi_Format-01-Oct-2026-30-Nov-2026_FINAL.xls",
+        "raw/2026-11/uti/Risk-o-meter_Funds_and_Benchmark_Nov2026.xlsx",
+        "raw/2026-11/uti/Sebi_Exposure_as_on_30_Nov_2026_FINAL.xlsx"
       ]
     },
     {
@@ -680,7 +420,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10-ter/mirae/IN_MF_EXPENSE_RATIO_SEBI_V3_24112026.xls"
+        "raw/2026-11-ter/mirae/IN_MF_EXPENSE_RATIO_SEBI_V3_09122026.xls"
       ]
     },
     {
@@ -688,7 +428,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10-ter/nippon/TotalExpenseRatio2026-2027.xlsx"
+        "raw/2026-11-ter/nippon/TotalExpenseRatio2026-2027.xlsx"
       ]
     },
     {
@@ -696,7 +436,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10-ter/sbi/current-year-ter.xlsx"
+        "raw/2026-11-ter/sbi/current-year-ter.xlsx"
       ]
     },
     {
@@ -704,7 +444,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10-ter/shriram/Shriram-Disclosure-of-Commission-Expenses-Act-FYR-2025-26.xlsx"
+        "raw/2026-11-ter/shriram/Shriram-Disclosure-of-Commission-Expenses-Act-FYR-2025-26.xlsx"
       ]
     },
     {
@@ -712,7 +452,7 @@
       "status": "ok",
       "detail": "from HTML tables",
       "files": [
-        "raw/2026-10-ter/boi/ter_tables.json"
+        "raw/2026-11-ter/boi/ter_tables.json"
       ]
     },
     {
@@ -720,7 +460,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10-ter/franklin/annual-recurring-expense-ratio-mar09-iqrxgqso-en-in.xls"
+        "raw/2026-11-ter/franklin/annual-recurring-expense-ratio-mar09-iqrxgqso-en-in.xls"
       ]
     },
     {
@@ -728,7 +468,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10-ter/lic/Total_Expense_Ratio.xlsx"
+        "raw/2026-11-ter/lic/Total_Expense_Ratio.xlsx"
       ]
     },
     {
@@ -736,7 +476,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10-ter/quantum/TER.xlsx"
+        "raw/2026-11-ter/quantum/TER.xlsx"
       ]
     },
     {
@@ -744,93 +484,85 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-10-ter/zerodha/TER_Disclosure_01-Apr-2026.xlsx"
+        "raw/2026-11-ter/zerodha/TER_Disclosure_01-Apr-2026.xlsx"
       ]
     }
   ],
   "warnings": [
-    "baroda/Portfolio_Holdings_and_Exposure-October_2026_20839.xlsx: no portfolio tables found",
-    "hdfc/Monthly HDFC Gold ETF - 31 October 2026.xlsx: no portfolio tables found",
-    "hdfc/Monthly HDFC NIFTY 1D RATE LIQUID ETF - 31 October 2026.xlsx: no portfolio tables found",
-    "hdfc/Monthly HDFC SILVER ETF - 31 October 2026.xlsx: no portfolio tables found",
-    "helios/helios-overnight-fund-monthly-portfolio-as-on-31st-october-2026.xlsx: no portfolio tables found",
-    "icici/ICICI_PRUDENTIAL_SILVER_ETF.xlsx: no portfolio tables found",
-    "icici/ICICI_Prudential_BSE_Liquid_Rate_ETF_-_Growth.xlsx: no portfolio tables found",
-    "icici/ICICI_Prudential_BSE_Liquid_Rate_ETF_-_IDCW.xlsx: no portfolio tables found",
-    "icici/ICICI_Prudential_Gold_ETF.xlsx: no portfolio tables found",
-    "mirae/mafgf_oct2026.xlsx: no portfolio tables found",
+    "baroda/Portfolio_Holdings_and_Exposure-November_2026_21256.xlsx: no portfolio tables found",
+    "helios/helios-overnight-fund-monthly-portfolio-as-on-30th-november-2026.xlsx: no portfolio tables found",
+    "mirae/1dgrowth_nov2026.xlsx: no portfolio tables found",
+    "mirae/masef_nov2026.xlsx: no portfolio tables found",
+    "nj/NJ-MF-Monthly-Portfolio-NJOVERFD-November-2026-20261209063545.xlsx: no portfolio tables found",
     "nj/NJ-MF-Monthly-Portfolio-NJOVERFD-October-2026-20261109050849.XLS: no portfolio tables found",
-    "nj/NJ-MF-Monthly-Portfolio-NJOVERFD-September-2026-20261008113408.xlsx: no portfolio tables found",
-    "uti/Divmast_asof-01-Oct-2026-31-Oct-2026_final.xls: no portfolio tables found",
-    "uti/Fut_Disclo-Fut_Exposure_Sebi_Format-01-Oct-2026-31-Oct-2026_FINAL.xls: no portfolio tables found",
-    "uti/Risk-o-meter_Funds_and_Benchmark_Oct2026.xlsx: no portfolio tables found",
+    "uti/Divmast_asof-01-Oct-2026-30-Nov-2026_FINAL.xls: no portfolio tables found",
+    "uti/Fut_Disclo-Fut_Exposure_Sebi_Format-01-Oct-2026-30-Nov-2026_FINAL.xls: no portfolio tables found",
+    "uti/Risk-o-meter_Funds_and_Benchmark_Nov2026.xlsx: no portfolio tables found",
     "TER boi/ter_tables.json: no TER table found",
     "TER annual-recurring-expense-ratio-mar09-iqrxgqso-en-in.xls: could not read (Unsupported format, or corrupt file: Expected BOF record; found b'<!doctyp')",
     "TER quantum/TER.xlsx: no TER table found",
     "TER shriram/Shriram-Disclosure-of-Commission-Expenses-Act-FYR-2025-26.xlsx: no TER table found",
-    "Duplicate portfolio for jm-aggressive-hybrid-fund in jm/Monthly_Portfolio-_JM_Aggressive_Hybrid_Fund_-_Oct_31_2026.xlsx / JM Aggressive Hybrid Fund; keeping the first",
-    "nippon-india-crisil-ibx-financial-services-3-6-months-debt-index-fund: ISIN holdings add up to 108.4% of NAV; check the sheet",
-    "Duplicate portfolio for ppfas-parag-parikh-conservative-hybrid-fund in ppfas/PPFAS_Monthly_Portfolio_Report_October_31_2026.xls / PPCHF; keeping the first",
-    "Duplicate portfolio for ppfas-parag-parikh-arbitrage-fund in ppfas/PPFAS_Monthly_Portfolio_Report_October_31_2026.xls / PPAF; keeping the first",
-    "Duplicate portfolio for ppfas-parag-parikh-dynamic-asset-allocation-fund in ppfas/PPFAS_Monthly_Portfolio_Report_October_31_2026.xls / PPDAAF; keeping the first",
-    "Duplicate portfolio for ppfas-parag-parikh-flexi-cap-fund in ppfas/PPFCF_PPFAS_Monthly_Portfolio_Report_October_31_2026.xlsx / PPFCF; keeping the first",
-    "Duplicate portfolio for ppfas-parag-parikh-large-cap-fund in ppfas/PPLCF_PPFAS_Monthly_Portfolio_Report_October_31_2026.xlsx / PPLCF; keeping the first",
-    "Duplicate portfolio for ppfas-parag-parikh-liquid-fund in ppfas/PPLF_PPFAS_Monthly_Portfolio_Report_October_31_2026.xlsx / PPLF; keeping the first",
-    "Duplicate portfolio for ppfas-parag-parikh-elss-tax-saver-fund in ppfas/PPTSF_PPFAS_Monthly_Portfolio_Report_October_31_2026.xlsx / PPTSF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TGLDFOF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TEQPEF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TSCAPF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TRSFP; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TRSFM; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TREF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNMIIF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNMIMIF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNA30IF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNRIF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNPBETF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNMSHIF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNMMIF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNMIF150; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNITIF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNIDETF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNFSIF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNCMIF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNAIF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TIFNA; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TNETF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TMULTICF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TMAOF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TINR; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TTOFE; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TEOF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TISF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TIPHF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TIIF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TICF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / THOF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TFEF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TMCAPF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TCS; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TTSF96; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TDIVYF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TDIF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TYCF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TBCF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TIFSA; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TBSBGIF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TBFSF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TAF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TEGF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TSTBF; keeping the first",
-    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_31st_October_2026....xlsx / TRSFC; keeping the first",
+    "Duplicate portfolio for capitalmind-multi-asset-allocation-fund in capitalmind/CMMAAF_Monthly_Portfolio_Disclosure_November_2026_7e6f795d10.xlsx / CMMAAF_30th November 2026; keeping the first",
+    "Duplicate portfolio for jm-aggressive-hybrid-fund in jm/Monthly_Portfolio-_JM_Aggressive_Hybrid_Fund_-_Nov_30_2026.xlsx / JM Aggressive Hybrid Fund; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-conservative-hybrid-fund in ppfas/PPFAS_Monthly_Portfolio_Report_November_30_2026.xls / PPCHF; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-arbitrage-fund in ppfas/PPFAS_Monthly_Portfolio_Report_November_30_2026.xls / PPAF; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-dynamic-asset-allocation-fund in ppfas/PPFAS_Monthly_Portfolio_Report_November_30_2026.xls / PPDAAF; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-flexi-cap-fund in ppfas/PPFCF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx / PPFCF; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-large-cap-fund in ppfas/PPLCF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx / PPLCF; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-liquid-fund in ppfas/PPLF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx / PPLF; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-elss-tax-saver-fund in ppfas/PPTSF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx / PPTSF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TGLDFOF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TEQPEF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TSCAPF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TRSFP; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TRSFM; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TREF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNMIIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNMIMIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNA30IF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNRIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNPBETF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNMSHIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNMMIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNMIF150; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNITIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNIDETF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNFSIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNCMIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNAIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNETF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TMULTICF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TMAOF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TINR; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TTOFE; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TEOF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TISF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TIPHF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TIIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TICF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / THOF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TFEF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TMCAPF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TCS; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TTSF96; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TDIVYF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TDIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TYCF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TBCF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TBFSF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TAF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TEGF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TRSFC; keeping the first",
     "TER matched for 0/0 boi schemes",
     "TER matched for 0/0 lic schemes",
-    "TER matched for 46/47 mirae schemes",
+    "TER matched for 46/48 mirae schemes",
     "TER matched for 95/104 nippon schemes",
     "TER matched for 0/0 quantum schemes",
-    "TER matched for 105/116 sbi schemes",
+    "TER matched for 105/114 sbi schemes",
     "TER matched for 0/10 shriram schemes",
     "TER matched for 0/0 zerodha schemes",
-    "angelone: using previous month's portfolio (this month's file not found yet)"
+    "angelone: using previous month's portfolio (this month's file not found yet)",
+    "hdfc: using previous month's portfolio (this month's file not found yet)",
+    "icici: using previous month's portfolio (this month's file not found yet)"
   ]
 }

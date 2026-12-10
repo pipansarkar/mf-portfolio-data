@@ -1,0 +1,568 @@
+{
+  "month": "2026-11",
+  "crawl": [
+    {
+      "amc": "absl",
+      "status": "error",
+      "detail": "URLError: <urlopen error [Errno -2] Name or service not known>",
+      "files": []
+    },
+    {
+      "amc": "angelone",
+      "status": "blocked",
+      "detail": "HTTP 403",
+      "files": []
+    },
+    {
+      "amc": "axis",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/axis/Monthly_Portfolio_30_11_2026_c71955371c.xlsx"
+      ]
+    },
+    {
+      "amc": "baroda",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/baroda/Portfolio_Holdings_and_Exposure-November_2026_21256.xlsx"
+      ]
+    },
+    {
+      "amc": "capitalmind",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/capitalmind/CMARB_Monthly_Portfolio_Disclosure_November_2026_da8b157f95.xlsx",
+        "raw/2026-11/capitalmind/CMFLEXI_Monthly_Portfolio_Disclosure_November_2026_3750730c77.xlsx",
+        "raw/2026-11/capitalmind/CMLIQ_Monthly_Portfolio_Disclosure_November_2026_719a8adffe.xlsx",
+        "raw/2026-11/capitalmind/CMMAAF_Monthly_Portfolio_Disclosure_June_2026_11dcac4356.xlsx",
+        "raw/2026-11/capitalmind/CMMAAF_Monthly_Portfolio_Disclosure_November_2026_7e6f795d10.xlsx"
+      ]
+    },
+    {
+      "amc": "dsp",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/dsp/DSP_Equity_ISIN_Portfolio_as_on_30_Nov_2026.xlsx",
+        "raw/2026-11/dsp/DSP_Debt_ISIN_Portfolio_as_on_30_Nov_2026.xlsx"
+      ]
+    },
+    {
+      "amc": "groww",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/groww/Monthly_Portfolio-_Nov_30_2026.xlsx"
+      ]
+    },
+    {
+      "amc": "hdfc",
+      "status": "no_files",
+      "detail": "waiting for links from the Mac browser collector",
+      "files": []
+    },
+    {
+      "amc": "helios",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/helios/helios-arbitrage-fund-monthly-portfolio-as-on-30-november-2026.xlsx",
+        "raw/2026-11/helios/helios-balanced-advantage-fund-monthly-portfolio-as-on-30-november-2026.xlsx",
+        "raw/2026-11/helios/helios-financial-services-fund-monthly-portfolio-as-on-30th-november-2026.xlsx",
+        "raw/2026-11/helios/helios-flexi-cap-fund-monthly-portfolio-as-on-30th-november-2026.xlsx",
+        "raw/2026-11/helios/helios-large-mid-cap-fund-monthly-portfolio-as-on-30th-november-2026.xlsx",
+        "raw/2026-11/helios/helios-mid-cap-fund-monthly-portfolio-as-on-30th-november-2026.xlsx",
+        "raw/2026-11/helios/helios-overnight-fund-monthly-portfolio-as-on-30th-november-2026.xlsx",
+        "raw/2026-11/helios/helios-small-cap-fund-monthly-portfolio-as-on-30th-november-2026.xlsx"
+      ]
+    },
+    {
+      "amc": "icici",
+      "status": "error",
+      "detail": "RemoteDisconnected: Remote end closed connection without response",
+      "files": []
+    },
+    {
+      "amc": "jm",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/jm/Monthly_Portfolio_-_JM_Large_Cap_Fund_-_Nov_30_2026.xlsx",
+        "raw/2026-11/jm/Monthly_Portfolio_-_JM_Mid_cap_Fund_-_Nov_30_2026.xlsx",
+        "raw/2026-11/jm/Monthly_Portfolio_-_JM_Multi_Asset_Allocation_Fund-_Nov_30_2026.xlsx",
+        "raw/2026-11/jm/Monthly_Portfolio_-_JM_Small_Cap_Fund_-_Nov_30_2026.xlsx",
+        "raw/2026-11/jm/Monthly_Portfolio-_JM_Aggressive_Hybrid_Fund_-_Nov_30_2026.xlsx"
+      ]
+    },
+    {
+      "amc": "mirae",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/mirae/1dgrowth_nov2026.xlsx",
+        "raw/2026-11/mirae/200ewetf_nov2026.xlsx",
+        "raw/2026-11/mirae/50ew_nov2026.xlsx",
+        "raw/2026-11/mirae/912ibxfs_nov2026.xlsx",
+        "raw/2026-11/mirae/alpha_nov2026.xlsx",
+        "raw/2026-11/mirae/alphafof_nov2026.xlsx",
+        "raw/2026-11/mirae/b2cetf_nov2026.xlsx",
+        "raw/2026-11/mirae/evetf_nov2026.xlsx",
+        "raw/2026-11/mirae/fmps6p1_nov2026.xlsx",
+        "raw/2026-11/mirae/hybif_nov2026.xlsx",
+        "raw/2026-11/mirae/infraetf_nov2026.xlsx",
+        "raw/2026-11/mirae/itetf_nov2026.xlsx",
+        "raw/2026-11/mirae/mabaf_nov2026.xlsx",
+        "raw/2026-11/mirae/mabff_nov2026.xlsx",
+        "raw/2026-11/mirae/macbf_nov2026.xlsx",
+        "raw/2026-11/mirae/macif_nov2026.xlsx",
+        "raw/2026-11/mirae/macmf_nov2026.xlsx",
+        "raw/2026-11/mirae/maeaf_nov2026.xlsx",
+        "raw/2026-11/mirae/maff_nov2026.xlsx",
+        "raw/2026-11/mirae/maftf_nov2026.xlsx",
+        "raw/2026-11/mirae/magef_nov2026.xlsx",
+        "raw/2026-11/mirae/mahcf_nov2026.xlsx",
+        "raw/2026-11/mirae/mahsf_nov2026.xlsx",
+        "raw/2026-11/mirae/maipf_nov2026.xlsx",
+        "raw/2026-11/mirae/maldf_nov2026.xlsx",
+        "raw/2026-11/mirae/mammf_nov2026.xlsx",
+        "raw/2026-11/mirae/man50etf_nov2026.xlsx",
+        "raw/2026-11/mirae/manjf_nov2026.xlsx",
+        "raw/2026-11/mirae/manmf_nov2026.xlsx",
+        "raw/2026-11/mirae/mansj28f_nov2026.xlsx",
+        "raw/2026-11/mirae/maonf_nov2026.xlsx",
+        "raw/2026-11/mirae/masef_nov2026.xlsx",
+        "raw/2026-11/mirae/maslf_nov2026.xlsx",
+        "raw/2026-11/mirae/matsf_nov2026.xlsx",
+        "raw/2026-11/mirae/mausf_nov2026.xlsx",
+        "raw/2026-11/mirae/mdbf_nov2026.xlsx",
+        "raw/2026-11/mirae/metaletf_nov2026.xlsx",
+        "raw/2026-11/mirae/metalfof_nov2026.xlsx",
+        "raw/2026-11/mirae/miccf_nov2026.xlsx",
+        "raw/2026-11/mirae/midsmall_nov2026.xlsx",
+        "raw/2026-11/mirae/mnsfof_nov2026.xlsx",
+        "raw/2026-11/mirae/multietf_nov2026.xlsx",
+        "raw/2026-11/mirae/n50if_nov2026.xlsx",
+        "raw/2026-11/mirae/sensex_nov2026.xlsx",
+        "raw/2026-11/mirae/silvrfof_nov2026.xlsx",
+        "raw/2026-11/mirae/smartfof_nov2026.xlsx",
+        "raw/2026-11/mirae/sml250_nov2026.xlsx",
+        "raw/2026-11/mirae/smqfof_nov2026.xlsx",
+        "raw/2026-11/mirae/tm750_nov2026.xlsx",
+        "raw/2026-11/mirae/top20etf_nov2026.xlsx"
+      ]
+    },
+    {
+      "amc": "motilal",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/motilal/Scheme_Portfolio_Details_November_2026.xlsx"
+      ]
+    },
+    {
+      "amc": "nippon",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/nippon/NIMF-MONTHLY-PORTFOLIO-30-Nov-26.xls"
+      ]
+    },
+    {
+      "amc": "nj",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NBAF-November-2026-20261209063218.xlsx",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJABF-November-2026-20261209063126.xlsx",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJELSTCH-November-2026-20261209063304.xlsx",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJFCP-November-2026-20261209063413.xlsx",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJMOF-November-2026-20261209063514.xlsx",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJOVERFD-November-2026-20261209063545.xlsx",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJOVERFD-October-2026-20261109050849.XLS",
+        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NVAF-November-2026-20261209063628.xlsx"
+      ]
+    },
+    {
+      "amc": "oldbridge",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/oldbridge/OBMF_Arbitrage_Portfolio_Nov_26_f125be240e.xlsx",
+        "raw/2026-11/oldbridge/OBMF_Flexi_Cap_Portfolio_Nov_26_f09321650b.xlsx",
+        "raw/2026-11/oldbridge/OBMF_Focused_Portfolio_Nov_26_b353bc96cf.xlsx"
+      ]
+    },
+    {
+      "amc": "ppfas",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/ppfas/PPAF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx",
+        "raw/2026-11/ppfas/PPCHF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx",
+        "raw/2026-11/ppfas/PPDAAF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx",
+        "raw/2026-11/ppfas/PPFAS_Monthly_Portfolio_Report_November_30_2026.xls",
+        "raw/2026-11/ppfas/PPFCF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx",
+        "raw/2026-11/ppfas/PPLCF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx",
+        "raw/2026-11/ppfas/PPLF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx",
+        "raw/2026-11/ppfas/PPTSF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx"
+      ]
+    },
+    {
+      "amc": "samco",
+      "status": "error",
+      "detail": "HTTPError: HTTP Error 500: Internal Server Error",
+      "files": []
+    },
+    {
+      "amc": "sbi",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/sbi/all-schemes-monthly-portfolio---as-on-30th-november-2026178a56e5-b4b8-4f5f-9e4d-94d0d77aaa7c.xlsx"
+      ]
+    },
+    {
+      "amc": "shriram",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/shriram/Monthly-Portfolio-Shriram-Mutual-Fund-November-2026.xls"
+      ]
+    },
+    {
+      "amc": "tata",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx"
+      ]
+    },
+    {
+      "amc": "uti",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/uti/Divmast_asof-01-Oct-2026-30-Nov-2026_FINAL.xls",
+        "raw/2026-11/uti/Fut_Disclo-Fut_Exposure_Sebi_Format-01-Oct-2026-30-Nov-2026_FINAL.xls",
+        "raw/2026-11/uti/Risk-o-meter_Funds_and_Benchmark_Nov2026.xlsx",
+        "raw/2026-11/uti/Sebi_Exposure_as_on_30_Nov_2026_FINAL.xlsx"
+      ]
+    },
+    {
+      "amc": "360one",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "bajaj",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "bandhan",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "boi",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "canara",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "choice",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "edelweiss",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "franklin",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "hsbc",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "invesco",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "iti",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "jiobr",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "kotak",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "lic",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "mahindra",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "navi",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "pgim",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "quant",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "quantum",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "sundaram",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "taurus",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "trust",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "unifi",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "union",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "whiteoak",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    },
+    {
+      "amc": "zerodha",
+      "status": "no_files",
+      "detail": "no disclosure page known yet",
+      "files": []
+    }
+  ],
+  "ter": [
+    {
+      "amc": "angelone",
+      "status": "blocked",
+      "detail": "HTTP 403",
+      "files": []
+    },
+    {
+      "amc": "mirae",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11-ter/mirae/IN_MF_EXPENSE_RATIO_SEBI_V3_09122026.xls"
+      ]
+    },
+    {
+      "amc": "nippon",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11-ter/nippon/TotalExpenseRatio2026-2027.xlsx"
+      ]
+    },
+    {
+      "amc": "sbi",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11-ter/sbi/current-year-ter.xlsx"
+      ]
+    },
+    {
+      "amc": "shriram",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11-ter/shriram/Shriram-Disclosure-of-Commission-Expenses-Act-FYR-2025-26.xlsx"
+      ]
+    },
+    {
+      "amc": "boi",
+      "status": "ok",
+      "detail": "from HTML tables",
+      "files": [
+        "raw/2026-11-ter/boi/ter_tables.json"
+      ]
+    },
+    {
+      "amc": "franklin",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11-ter/franklin/annual-recurring-expense-ratio-mar09-iqrxgqso-en-in.xls"
+      ]
+    },
+    {
+      "amc": "lic",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11-ter/lic/Total_Expense_Ratio.xlsx"
+      ]
+    },
+    {
+      "amc": "quantum",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11-ter/quantum/TER.xlsx"
+      ]
+    },
+    {
+      "amc": "zerodha",
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11-ter/zerodha/TER_Disclosure_01-Apr-2026.xlsx"
+      ]
+    }
+  ],
+  "warnings": [
+    "baroda/Portfolio_Holdings_and_Exposure-November_2026_21256.xlsx: no portfolio tables found",
+    "helios/helios-overnight-fund-monthly-portfolio-as-on-30th-november-2026.xlsx: no portfolio tables found",
+    "mirae/1dgrowth_nov2026.xlsx: no portfolio tables found",
+    "mirae/masef_nov2026.xlsx: no portfolio tables found",
+    "nj/NJ-MF-Monthly-Portfolio-NJOVERFD-November-2026-20261209063545.xlsx: no portfolio tables found",
+    "nj/NJ-MF-Monthly-Portfolio-NJOVERFD-October-2026-20261109050849.XLS: no portfolio tables found",
+    "uti/Divmast_asof-01-Oct-2026-30-Nov-2026_FINAL.xls: no portfolio tables found",
+    "uti/Fut_Disclo-Fut_Exposure_Sebi_Format-01-Oct-2026-30-Nov-2026_FINAL.xls: no portfolio tables found",
+    "uti/Risk-o-meter_Funds_and_Benchmark_Nov2026.xlsx: no portfolio tables found",
+    "TER boi/ter_tables.json: no TER table found",
+    "TER annual-recurring-expense-ratio-mar09-iqrxgqso-en-in.xls: could not read (Unsupported format, or corrupt file: Expected BOF record; found b'<!doctyp')",
+    "TER quantum/TER.xlsx: no TER table found",
+    "TER shriram/Shriram-Disclosure-of-Commission-Expenses-Act-FYR-2025-26.xlsx: no TER table found",
+    "Duplicate portfolio for capitalmind-multi-asset-allocation-fund in capitalmind/CMMAAF_Monthly_Portfolio_Disclosure_November_2026_7e6f795d10.xlsx / CMMAAF_30th November 2026; keeping the first",
+    "Duplicate portfolio for jm-aggressive-hybrid-fund in jm/Monthly_Portfolio-_JM_Aggressive_Hybrid_Fund_-_Nov_30_2026.xlsx / JM Aggressive Hybrid Fund; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-conservative-hybrid-fund in ppfas/PPFAS_Monthly_Portfolio_Report_November_30_2026.xls / PPCHF; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-arbitrage-fund in ppfas/PPFAS_Monthly_Portfolio_Report_November_30_2026.xls / PPAF; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-dynamic-asset-allocation-fund in ppfas/PPFAS_Monthly_Portfolio_Report_November_30_2026.xls / PPDAAF; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-flexi-cap-fund in ppfas/PPFCF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx / PPFCF; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-large-cap-fund in ppfas/PPLCF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx / PPLCF; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-liquid-fund in ppfas/PPLF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx / PPLF; keeping the first",
+    "Duplicate portfolio for ppfas-parag-parikh-elss-tax-saver-fund in ppfas/PPTSF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx / PPTSF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TGLDFOF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TEQPEF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TSCAPF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TRSFP; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TRSFM; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TREF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNMIIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNMIMIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNA30IF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNRIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNPBETF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNMSHIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNMMIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNMIF150; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNITIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNIDETF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNFSIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNCMIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNAIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TNETF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TMULTICF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TMAOF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TINR; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TTOFE; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TEOF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TISF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TIPHF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TIIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TICF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / THOF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TFEF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TMCAPF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TCS; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TTSF96; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TDIVYF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TDIF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TYCF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TBCF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TBFSF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TAF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TEGF; keeping the first",
+    "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TRSFC; keeping the first",
+    "TER matched for 0/0 boi schemes",
+    "TER matched for 0/0 lic schemes",
+    "TER matched for 46/48 mirae schemes",
+    "TER matched for 95/104 nippon schemes",
+    "TER matched for 0/0 quantum schemes",
+    "TER matched for 105/114 sbi schemes",
+    "TER matched for 0/10 shriram schemes",
+    "TER matched for 0/0 zerodha schemes",
+    "angelone: using previous month's portfolio (this month's file not found yet)",
+    "hdfc: using previous month's portfolio (this month's file not found yet)",
+    "icici: using previous month's portfolio (this month's file not found yet)"
+  ]
+}
