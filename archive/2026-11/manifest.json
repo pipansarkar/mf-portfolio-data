@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "as_of": "2026-11-30",
-  "generated_at": "2026-12-12T19:05:02+00:00",
+  "generated_at": "2026-12-13T18:29:56+00:00",
   "file": "funds.json",
-  "sha256": "ab6777791a8b319fee3467da669801d1a423be0fb5af7795b96d20a97b69a26d",
-  "bytes": 1497566,
-  "fund_count": 1039,
+  "sha256": "f5c791af4165cbf3c23ec035ab8b5e2fc65f7c4f9bccebf5535ac2444b56e648",
+  "bytes": 1425851,
+  "fund_count": 1001,
   "month": "2026-11",
   "coverage": {
     "month": "2026-11",
@@ -13,6 +13,7 @@
     "amcs_current": [
       "axis",
       "baroda",
+      "capitalmind",
       "dsp",
       "groww",
       "helios",
@@ -26,7 +27,6 @@
       "ppfas",
       "sbi",
       "shriram",
-      "tata",
       "uti"
     ],
     "missing": [
@@ -37,7 +37,6 @@
       "bandhan",
       "boi",
       "canara",
-      "capitalmind",
       "choice",
       "edelweiss",
       "franklin",
@@ -55,6 +54,7 @@
       "quantum",
       "samco",
       "sundaram",
+      "tata",
       "taurus",
       "trust",
       "unifi",
@@ -63,7 +63,8 @@
       "zerodha"
     ],
     "blocked": [
-      "angelone"
+      "angelone",
+      "tata"
     ],
     "missing_names": [
       "360 ONE Mutual Fund",
@@ -73,7 +74,6 @@
       "Bandhan Mutual Fund",
       "Bank of India Mutual Fund",
       "Canara Robeco Mutual Fund",
-      "Capitalmind Mutual Fund",
       "Choice Mutual Fund",
       "Edelweiss Mutual Fund",
       "Franklin Templeton Mutual Fund",
@@ -92,6 +92,7 @@
       "Samco Mutual Fund",
       "Sundaram Mutual Fund",
       "TRUST Mutual Fund",
+      "Tata Mutual Fund",
       "Taurus Mutual Fund",
       "Unifi Mutual Fund",
       "Union Mutual Fund",
