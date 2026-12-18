@@ -583,9 +583,11 @@
     },
     {
       "amc": "zerodha",
-      "status": "no_files",
-      "detail": "no disclosure page known yet",
-      "files": []
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/zerodha/Top_10_Holdings_by_Issuer_as_on_November_30_2026.xlsx"
+      ]
     }
   ],
   "ter": [
@@ -600,7 +602,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-11-ter/mirae/IN_MF_EXPENSE_RATIO_SEBI_V3_16122026.xls"
+        "raw/2026-11-ter/mirae/IN_MF_EXPENSE_RATIO_SEBI_V3_17122026.xls"
       ]
     },
     {
@@ -745,7 +747,7 @@
     "TER matched for 0/0 quantum schemes",
     "TER matched for 105/114 sbi schemes",
     "TER matched for 0/10 shriram schemes",
-    "TER matched for 0/0 zerodha schemes",
+    "TER matched for 0/23 zerodha schemes",
     "angelone: using previous month's portfolio (this month's file not found yet)",
     "hdfc: using previous month's portfolio (this month's file not found yet)"
   ]

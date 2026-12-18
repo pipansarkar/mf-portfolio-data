@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "as_of": "2026-11-30",
-  "generated_at": "2026-12-17T10:42:22+00:00",
+  "generated_at": "2026-12-18T10:26:33+00:00",
   "file": "funds.json",
-  "sha256": "6877d2f028be033f3eab9fa92fd10e3326bc89b8eda3313cfc67437b2d8f1290",
-  "bytes": 1497527,
-  "fund_count": 1039,
+  "sha256": "d69634c7ad56e97bcd02c64adc41fd2da00915d91e114f13f0c70f276094f4b4",
+  "bytes": 1506892,
+  "fund_count": 1062,
   "month": "2026-11",
   "coverage": {
     "month": "2026-11",
@@ -29,7 +29,8 @@
       "sbi",
       "shriram",
       "tata",
-      "uti"
+      "uti",
+      "zerodha"
     ],
     "missing": [
       "360one",
@@ -59,8 +60,7 @@
       "trust",
       "unifi",
       "union",
-      "whiteoak",
-      "zerodha"
+      "whiteoak"
     ],
     "blocked": [
       "angelone"
@@ -93,8 +93,7 @@
       "Taurus Mutual Fund",
       "Unifi Mutual Fund",
       "Union Mutual Fund",
-      "WhiteOak Capital Mutual Fund",
-      "Zerodha Mutual Fund"
+      "WhiteOak Capital Mutual Fund"
     ]
   }
 }
