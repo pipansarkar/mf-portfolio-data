@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "as_of": "2026-11-30",
-  "generated_at": "2026-12-18T10:26:33+00:00",
+  "generated_at": "2026-12-19T10:02:49+00:00",
   "file": "funds.json",
-  "sha256": "d69634c7ad56e97bcd02c64adc41fd2da00915d91e114f13f0c70f276094f4b4",
-  "bytes": 1506892,
+  "sha256": "1b80df1bbadb3cacd40890631ba4cea0f9d7a6489d2f37315ad6e857aeaf58a5",
+  "bytes": 1506890,
   "fund_count": 1062,
   "month": "2026-11",
   "coverage": {
