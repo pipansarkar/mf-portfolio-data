@@ -31,17 +31,23 @@
     },
     {
       "amc": "capitalmind",
-      "status": "error",
-      "detail": "TimeoutError: Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://capitalmindmf.com/statutory-disclosures.html\", waiting until \"domcontentloaded\"\n",
-      "files": []
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/capitalmind/CMARB_Monthly_Portfolio_Disclosure_November_2026_da8b157f95.xlsx",
+        "raw/2026-11/capitalmind/CMFLEXI_Monthly_Portfolio_Disclosure_November_2026_3750730c77.xlsx",
+        "raw/2026-11/capitalmind/CMLIQ_Monthly_Portfolio_Disclosure_November_2026_719a8adffe.xlsx",
+        "raw/2026-11/capitalmind/CMMAAF_Monthly_Portfolio_Disclosure_June_2026_11dcac4356.xlsx",
+        "raw/2026-11/capitalmind/CMMAAF_Monthly_Portfolio_Disclosure_November_2026_7e6f795d10.xlsx"
+      ]
     },
     {
       "amc": "dsp",
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-11/dsp/DSP_Equity_ISIN_Portfolio_as_on_30_Nov_2026.xlsx",
-        "raw/2026-11/dsp/DSP_Debt_ISIN_Portfolio_as_on_30_Nov_2026.xlsx"
+        "raw/2026-11/dsp/DSP_Debt_ISIN_Portfolio_as_on_30_Nov_2026.xlsx",
+        "raw/2026-11/dsp/DSP_Equity_ISIN_Portfolio_as_on_30_Nov_2026.xlsx"
       ]
     },
     {
@@ -334,9 +340,13 @@
     },
     {
       "amc": "oldbridge",
-      "status": "error",
-      "detail": "URLError: <urlopen error timed out>",
-      "files": []
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/oldbridge/OBMF_Arbitrage_Portfolio_Nov_26_f125be240e.xlsx",
+        "raw/2026-11/oldbridge/OBMF_Flexi_Cap_Portfolio_Nov_26_f09321650b.xlsx",
+        "raw/2026-11/oldbridge/OBMF_Focused_Portfolio_Nov_26_b353bc96cf.xlsx"
+      ]
     },
     {
       "amc": "ppfas",
@@ -678,6 +688,7 @@
     "TER annual-recurring-expense-ratio-mar09-iqrxgqso-en-in.xls: could not read (Unsupported format, or corrupt file: Expected BOF record; found b'<!doctyp')",
     "TER quantum/TER.xlsx: no TER table found",
     "TER shriram/Shriram-Disclosure-of-Commission-Expenses-Act-FYR-2025-26.xlsx: no TER table found",
+    "Duplicate portfolio for capitalmind-multi-asset-allocation-fund in capitalmind/CMMAAF_Monthly_Portfolio_Disclosure_November_2026_7e6f795d10.xlsx / CMMAAF_30th November 2026; keeping the first",
     "icici-prudential-10-year-constant-maturity-gilt-fund: ISIN holdings add up to 109.5% of NAV; check the sheet",
     "Duplicate portfolio for jm-aggressive-hybrid-fund in jm/Monthly_Portfolio-_JM_Aggressive_Hybrid_Fund_-_Nov_30_2026.xlsx / JM Aggressive Hybrid Fund; keeping the first",
     "Duplicate portfolio for ppfas-parag-parikh-conservative-hybrid-fund in ppfas/PPFAS_Monthly_Portfolio_Report_November_30_2026.xls / PPCHF; keeping the first",
@@ -738,7 +749,6 @@
     "TER matched for 0/10 shriram schemes",
     "TER matched for 0/23 zerodha schemes",
     "angelone: using previous month's portfolio (this month's file not found yet)",
-    "capitalmind: using previous month's portfolio (this month's file not found yet)",
     "hdfc: using previous month's portfolio (this month's file not found yet)"
   ]
 }
