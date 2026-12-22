@@ -9,9 +9,21 @@
     },
     {
       "amc": "angelone",
-      "status": "blocked",
-      "detail": "HTTP 403",
-      "files": []
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11/angelone/Monthly-Portfolio-November-2026-Angel-One-Gold-ETF-1.xlsx",
+        "raw/2026-11/angelone/Monthly-Portfolio-November-2026-Angel-One-Gold-ETF-FOF.xlsx",
+        "raw/2026-11/angelone/Monthly-Portfolio-November-2026-Angel-One-Nifty-50-ETF.xlsx",
+        "raw/2026-11/angelone/Monthly-Portfolio-November-2026-Angel-One-Nifty-50-Index-Fund.xlsx",
+        "raw/2026-11/angelone/Monthly-Portfolio-November-2026-Angel-One-Nifty-Total-Market-ETF.xlsx",
+        "raw/2026-11/angelone/Monthly-Portfolio-November-2026-Angel-One-Nifty-Total-Market-Index-Fund.xlsx",
+        "raw/2026-11/angelone/Monthly-Portfolio-November-2026-Angel-One-Nifty-Total-Market-Momentum-Quality-50-ETF.xlsx",
+        "raw/2026-11/angelone/Monthly-Portfolio-November-2026-Angel-One-Nifty-Total-Market-Momentum-Quality-50-Index-Fund.xlsx",
+        "raw/2026-11/angelone/Monthly-Portfolio-November-2026-Angel-One-Silver-ETF-1.xlsx",
+        "raw/2026-11/angelone/Monthly-Portfolio-November-2026-Angel-One-Silver-ETF-FOF.xlsx",
+        "raw/2026-11/angelone/Monthly-Portfolio-November-2026-AngelOne-Nifty-1D-Rate-Liquid-ETF-GROWTH.xlsx"
+      ]
     },
     {
       "amc": "axis",
@@ -593,16 +605,18 @@
   "ter": [
     {
       "amc": "angelone",
-      "status": "blocked",
-      "detail": "HTTP 403",
-      "files": []
+      "status": "ok",
+      "detail": "",
+      "files": [
+        "raw/2026-11-ter/angelone/Daily-TER-2026-27-239.xlsx"
+      ]
     },
     {
       "amc": "mirae",
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-11-ter/mirae/IN_MF_EXPENSE_RATIO_SEBI_V3_20122026.xls"
+        "raw/2026-11-ter/mirae/IN_MF_EXPENSE_RATIO_SEBI_V3_21122026.xls"
       ]
     },
     {
@@ -671,6 +685,9 @@
     }
   ],
   "warnings": [
+    "angelone/Monthly-Portfolio-November-2026-Angel-One-Gold-ETF-1.xlsx: no portfolio tables found",
+    "angelone/Monthly-Portfolio-November-2026-Angel-One-Silver-ETF-1.xlsx: no portfolio tables found",
+    "angelone/Monthly-Portfolio-November-2026-AngelOne-Nifty-1D-Rate-Liquid-ETF-GROWTH.xlsx: no portfolio tables found",
     "baroda/Portfolio_Holdings_and_Exposure-November_2026_21256.xlsx: no portfolio tables found",
     "helios/helios-overnight-fund-monthly-portfolio-as-on-30th-november-2026.xlsx: no portfolio tables found",
     "icici/ICICI_PRUDENTIAL_SILVER_ETF.xlsx: no portfolio tables found",
@@ -684,6 +701,7 @@
     "uti/Divmast_asof-01-Oct-2026-30-Nov-2026_FINAL.xls: no portfolio tables found",
     "uti/Fut_Disclo-Fut_Exposure_Sebi_Format-01-Oct-2026-30-Nov-2026_FINAL.xls: no portfolio tables found",
     "uti/Risk-o-meter_Funds_and_Benchmark_Nov2026.xlsx: no portfolio tables found",
+    "TER angelone/Daily-TER-2026-27-239.xlsx: no TER table found",
     "TER boi/ter_tables.json: no TER table found",
     "TER annual-recurring-expense-ratio-mar09-iqrxgqso-en-in.xls: could not read (Unsupported format, or corrupt file: Expected BOF record; found b'<!doctyp')",
     "TER quantum/TER.xlsx: no TER table found",
@@ -740,6 +758,7 @@
     "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TAF; keeping the first",
     "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TEGF; keeping the first",
     "Duplicate portfolio for tata-scheme-risk-o-meter in tata/Monthly_Portfolio_as_on_30th_November_2026.xlsx / TRSFC; keeping the first",
+    "TER matched for 0/8 angelone schemes",
     "TER matched for 0/0 boi schemes",
     "TER matched for 0/0 lic schemes",
     "TER matched for 46/48 mirae schemes",
@@ -748,7 +767,6 @@
     "TER matched for 105/114 sbi schemes",
     "TER matched for 0/10 shriram schemes",
     "TER matched for 0/23 zerodha schemes",
-    "angelone: using previous month's portfolio (this month's file not found yet)",
     "hdfc: using previous month's portfolio (this month's file not found yet)"
   ]
 }
