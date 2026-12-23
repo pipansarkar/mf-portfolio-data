@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "as_of": "2026-11-30",
-  "generated_at": "2026-12-22T11:08:08+00:00",
+  "generated_at": "2026-12-23T11:03:20+00:00",
   "file": "funds.json",
-  "sha256": "a0fb01b120fd7932b106e0fbd0e1c7999334c384fd6a73ac53107abe9b5a43a5",
-  "bytes": 1506628,
+  "sha256": "c0773c462032b908bf81d8526e44b97709194ed472b427a21286f0f9970f1b96",
+  "bytes": 1500579,
   "fund_count": 1062,
   "month": "2026-11",
   "coverage": {
     "month": "2026-11",
     "amcs_total": 48,
     "amcs_current": [
-      "angelone",
       "axis",
       "baroda",
       "capitalmind",
@@ -36,6 +35,7 @@
     "missing": [
       "360one",
       "absl",
+      "angelone",
       "bajaj",
       "bandhan",
       "boi",
@@ -62,10 +62,13 @@
       "union",
       "whiteoak"
     ],
-    "blocked": [],
+    "blocked": [
+      "angelone"
+    ],
     "missing_names": [
       "360 ONE Mutual Fund",
       "Aditya Birla Sun Life Mutual Fund",
+      "Angel One Mutual Fund",
       "Bajaj Finserv Mutual Fund",
       "Bandhan Mutual Fund",
       "Bank of India Mutual Fund",
