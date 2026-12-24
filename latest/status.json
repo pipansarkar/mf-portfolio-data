@@ -23,11 +23,9 @@
     },
     {
       "amc": "baroda",
-      "status": "ok",
-      "detail": "",
-      "files": [
-        "raw/2026-11/baroda/Portfolio_Holdings_and_Exposure-November_2026_21256.xlsx"
-      ]
+      "status": "error",
+      "detail": "URLError: <urlopen error timed out>",
+      "files": []
     },
     {
       "amc": "capitalmind",
@@ -325,18 +323,9 @@
     },
     {
       "amc": "nj",
-      "status": "ok",
-      "detail": "",
-      "files": [
-        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NBAF-November-2026-20261209063218.xlsx",
-        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJABF-November-2026-20261209063126.xlsx",
-        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJELSTCH-November-2026-20261209063304.xlsx",
-        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJFCP-November-2026-20261209063413.xlsx",
-        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJMOF-November-2026-20261209063514.xlsx",
-        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJOVERFD-November-2026-20261209063545.xlsx",
-        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NJOVERFD-October-2026-20261109050849.XLS",
-        "raw/2026-11/nj/NJ-MF-Monthly-Portfolio-NVAF-November-2026-20261209063628.xlsx"
-      ]
+      "status": "error",
+      "detail": "TimeoutError: Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://www.njmutualfund.com/njmf-download?nme=127\", waiting until \"domcontentloaded\"\n",
+      "files": []
     },
     {
       "amc": "oldbridge",
@@ -602,7 +591,7 @@
       "status": "ok",
       "detail": "",
       "files": [
-        "raw/2026-11-ter/mirae/IN_MF_EXPENSE_RATIO_SEBI_V3_22122026.xls"
+        "raw/2026-11-ter/mirae/IN_MF_EXPENSE_RATIO_SEBI_V3_23122026.xls"
       ]
     },
     {
@@ -671,7 +660,6 @@
     }
   ],
   "warnings": [
-    "baroda/Portfolio_Holdings_and_Exposure-November_2026_21256.xlsx: no portfolio tables found",
     "helios/helios-overnight-fund-monthly-portfolio-as-on-30th-november-2026.xlsx: no portfolio tables found",
     "icici/ICICI_PRUDENTIAL_SILVER_ETF.xlsx: no portfolio tables found",
     "icici/ICICI_Prudential_BSE_Liquid_Rate_ETF_-_Growth.xlsx: no portfolio tables found",
@@ -679,8 +667,6 @@
     "icici/ICICI_Prudential_Gold_ETF.xlsx: no portfolio tables found",
     "mirae/1dgrowth_nov2026.xlsx: no portfolio tables found",
     "mirae/masef_nov2026.xlsx: no portfolio tables found",
-    "nj/NJ-MF-Monthly-Portfolio-NJOVERFD-November-2026-20261209063545.xlsx: no portfolio tables found",
-    "nj/NJ-MF-Monthly-Portfolio-NJOVERFD-October-2026-20261109050849.XLS: no portfolio tables found",
     "uti/Divmast_asof-01-Oct-2026-30-Nov-2026_FINAL.xls: no portfolio tables found",
     "uti/Fut_Disclo-Fut_Exposure_Sebi_Format-01-Oct-2026-30-Nov-2026_FINAL.xls: no portfolio tables found",
     "uti/Risk-o-meter_Funds_and_Benchmark_Nov2026.xlsx: no portfolio tables found",
@@ -745,7 +731,7 @@
     "TER matched for 46/48 mirae schemes",
     "TER matched for 95/104 nippon schemes",
     "TER matched for 0/0 quantum schemes",
-    "TER matched for 0/114 sbi schemes",
+    "TER matched for 105/114 sbi schemes",
     "TER matched for 0/10 shriram schemes",
     "TER matched for 0/23 zerodha schemes",
     "hdfc: using previous month's portfolio (this month's file not found yet)"
